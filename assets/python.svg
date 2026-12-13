@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="2 2 15 15" shape-rendering="crispEdges">
+<title>Python</title>
+<style>
+  :root { --ink: #272429; --red: #bb1029 }
+  @media (prefers-color-scheme: dark) { :root { --ink: #e8e5df; --red: #ff4f65 } }
+</style>
+<path fill="var(--ink)" d="M7 3h5v1h-5zM6 4h1v1h-1zM8 4h5v1h-5zM6 5h7v1h-7zM12 6h1v1h-1zM4 7h9v1h-9zM3 8h9v1h-9zM3 9h3v1h-3zM3 10h2v1h-2zM4 11h1v1h-1z"/>
+<path fill="var(--red)" d="M14 7h1v1h-1zM14 8h2v1h-2zM13 9h3v1h-3zM7 10h9v1h-9zM6 11h9v1h-9zM6 12h1v1h-1zM6 13h7v1h-7zM6 14h5v1h-5zM12 14h1v1h-1zM7 15h5v1h-5z"/>
+</svg>

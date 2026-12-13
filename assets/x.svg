@@ -1,12 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="66" height="46" viewBox="0 0 66 46" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 12 12" shape-rendering="crispEdges">
 <title>X</title>
 <style>
-  :root { --ink:#edece8; --soft:#c5c4c1; --rule:#3c4046; --paper:#171b20; --accent:#ff5368 }
-  @media (prefers-color-scheme:light) {
-    :root { --ink:#201d20; --soft:#444247; --rule:#d8d9dc; --paper:#f7f7f6; --accent:#b41028 }
-  }
+  :root { --ink: #272429; --red: #bb1029 }
+  @media (prefers-color-scheme: dark) { :root { --ink: #e8e5df; --red: #ff4f65 } }
 </style>
-<rect x="2.5" y="1.5" width="61" height="39" rx="19.5" stroke="var(--rule)" fill="var(--paper)"/>
-<g stroke="var(--ink)" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" transform="translate(15 11.5) scale(.79)"><path d="M4 4h5l11 16h-5ZM4 20l6.5-7.4M20 4l-6.45 7.4"/></g>
-<path transform="translate(41 17)" d="M0 8 8 0M1 0h7v7" stroke="var(--accent)" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" fill="none"/>
+<path fill="var(--ink)" d="M0 1h4v1h-4zM1 2h1v1h-1zM3 2h1v1h-1zM2 3h1v1h-1zM4 3h1v1h-1zM2 4h1v1h-1zM5 4h1v1h-1zM3 5h1v1h-1zM6 5h1v1h-1zM4 6h1v1h-1zM7 6h1v1h-1zM5 7h1v1h-1zM8 7h1v1h-1zM6 8h1v1h-1zM9 8h1v1h-1zM7 9h1v1h-1zM9 9h1v1h-1zM8 10h1v1h-1zM10 10h1v1h-1zM8 11h4v1h-4z"/>
+<path fill="var(--red)" d="M10 1h2v1h-2zM9 2h2v1h-2zM8 3h2v1h-2zM7 4h2v1h-2zM7 5h1v1h-1zM4 7h1v1h-1zM3 8h2v1h-2zM2 9h2v1h-2zM1 10h2v1h-2zM0 11h2v1h-2z"/>
 </svg>

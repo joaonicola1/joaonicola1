@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="2 2 15 15" shape-rendering="crispEdges">
+<title>Django</title>
+<style>
+  :root { --ink: #272429; --red: #bb1029 }
+  @media (prefers-color-scheme: dark) { :root { --ink: #e8e5df; --red: #ff4f65 } }
+</style>
+<path fill="var(--ink)" d="M10 3h2v1h-2zM10 4h2v1h-2zM10 5h2v1h-2zM10 6h2v1h-2zM13 6h2v1h-2zM6 7h6v1h-6zM13 7h2v1h-2zM5 8h7v1h-7zM13 8h2v1h-2zM4 9h3v1h-3zM10 9h2v1h-2zM13 9h2v1h-2zM4 10h2v1h-2zM10 10h2v1h-2zM13 10h2v1h-2zM4 11h2v1h-2zM10 11h2v1h-2zM13 11h2v1h-2zM4 12h3v1h-3zM10 12h2v1h-2zM13 12h2v1h-2zM5 13h7v1h-7zM13 13h2v1h-2zM6 14h6v1h-6zM13 14h2v1h-2zM12 15h2v1h-2z"/>
+<path fill="var(--red)" d="M13 3h2v1h-2zM13 4h2v1h-2z"/>
+</svg>

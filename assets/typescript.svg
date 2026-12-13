@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="2 2 15 15" shape-rendering="crispEdges">
+<title>TypeScript</title>
+<style>
+  :root { --ink: #272429; --red: #bb1029 }
+  @media (prefers-color-scheme: dark) { :root { --ink: #e8e5df; --red: #ff4f65 } }
+</style>
+<path fill="var(--ink)" d="M3 3h13v1h-13zM3 4h13v1h-13zM3 5h13v1h-13zM3 6h13v1h-13zM3 7h13v1h-13zM3 8h13v1h-13zM3 9h2v1h-2zM10 9h2v1h-2zM15 9h1v1h-1zM3 10h4v1h-4zM8 10h3v1h-3zM12 10h4v1h-4zM3 11h4v1h-4zM8 11h4v1h-4zM14 11h2v1h-2zM3 12h4v1h-4zM8 12h6v1h-6zM15 12h1v1h-1zM3 13h4v1h-4zM8 13h3v1h-3zM14 13h2v1h-2zM3 14h13v1h-13z"/>
+<path fill="var(--red)" d="M3 15h13v1h-13z"/>
+</svg>
