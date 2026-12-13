@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="66" height="46" viewBox="0 0 66 46" role="img">
+<title>X</title>
+<style>
+  :root { --ink:#edece8; --soft:#c5c4c1; --rule:#3c4046; --paper:#171b20; --accent:#ff5368 }
+  @media (prefers-color-scheme:light) {
+    :root { --ink:#201d20; --soft:#444247; --rule:#d8d9dc; --paper:#f7f7f6; --accent:#b41028 }
+  }
+</style>
+<rect x="2.5" y="1.5" width="61" height="39" rx="19.5" stroke="var(--rule)" fill="var(--paper)"/>
+<g stroke="var(--ink)" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" transform="translate(15 11.5) scale(.79)"><path d="M4 4h5l11 16h-5ZM4 20l6.5-7.4M20 4l-6.45 7.4"/></g>
+<path transform="translate(41 17)" d="M0 8 8 0M1 0h7v7" stroke="var(--accent)" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" fill="none"/>
+</svg>
